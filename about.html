@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Acerca - Canastito Fresco Don Lalo</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+   /* Estilos adicionales para la página Acerca */
+    .container { padding: 20px; max-width: 1200px; margin: auto; }
+    
+    /* Título principal centrado y más grande */
+    h1 {
+      color: #2a7f62;
+      text-align: center;
+      font-size: 3rem; /* Más grande */
+      margin-bottom: 40px;
+    }
+
+    h2, h3 { color: #2a7f62; }
+    h2 { margin-top: 30px; font-size: 2rem; }
+    h3 { margin-top: 20px; font-size: 1.5rem; }
+
+    p { line-height: 1.8; margin-bottom: 1rem; }
+
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-top: 20px; }
+    .card { padding: 20px; border: 1px solid #ddd; border-radius: 10px; background: #f9f9f9; }
+    .card img { max-width: 100%; border-radius: 10px; margin-bottom: 10px; }
+
+    .history img { width: 100%; max-height: 300px; object-fit: cover; border-radius: 10px; margin-top: 10px; }
+  </style>
+</head>
+<body>
+  <header>
+
+    <nav>
+      <ul>
+        <li><a href="inicio.html">Inicio</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="about.html">Acerca</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="#" onclick="toggleCart()">Carrito</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="container">
+    <h2>Acerca de Nosotros</h2>
+
+    <!-- Visión y Misión -->
+    <h3>Visión</h3>
+    <p>Ser la recaudería de referencia en nuestra comunidad ofreciendo productos frescos, saludables y de calidad, con un servicio amigable y honesto.</p>
+
+    <h3>Misión</h3>
+    <p>Proveer frutas, verduras, semillas y hierbas frescas a nuestros clientes, promoviendo la alimentación sana y apoyando a productores locales.</p>
+
+    <!-- Valores -->
+    <h3>Valores</h3>
+    <div class="grid">
+      <div class="card">
+        <img src="carrusel/frescura.jpg" alt="Frescura">
+        <h4>Frescura</h4>
+        <p>Garantizamos productos frescos y de calidad, directamente del productor a tu mesa.</p>
+      </div>
+      <div class="card">
+        <img src="carrusel/Sostenibilidad.jpg" alt="Sostenibilidad">
+        <h4>Sostenibilidad</h4>
+        <p>Apoyamos prácticas agrícolas responsables y amigables con el medio ambiente.</p>
+      </div>
+      <div class="card">
+        <img src="carrusel/Comunidad2.jpg" alt="Comunidad">
+        <h4>Comunidad</h4>
+        <p>Fortalecemos la relación con productores locales y clientes mediante confianza y cercanía.</p>
+      </div>
+      <div class="card">
+        <img src="carrusel/Transparencia.jpg" alt="Transparencia">
+        <h4>Transparencia</h4>
+        <p>Mostramos información clara sobre origen, calidad y manejo de nuestros productos.</p>
+      </div>
+    </div>
+
+    <!-- Historia -->
+    <h3>Nuestra Historia</h3>
+    <p>Canastito Fresco Don Lalo nace del sueño de un agricultor apasionado por la frescura y calidad de los productos naturales. Desde hace más de 10 años trabajamos para acercar alimentos saludables a cada hogar, respetando siempre el medio ambiente y apoyando a los productores locales.</p>
+    <div class="history">
+      <img src="carrusel/07cba9bb-39b6-492d-8802-918af43518b6.jpg" alt="Historia de Canastito Fresco">
+    </div>
+
+    <!-- ¿Por qué elegirnos? -->
+    <h3>¿Por qué elegirnos?</h3>
+    <p>Seleccionamos personalmente a los productores y cuidamos cada detalle en la cadena del campo a tu mesa, garantizando frescura, sabor y calidad en cada producto.</p>
+    <img src="carrusel/b4f73478-dd17-4335-9ceb-cfd091d534d1.jpg" alt="Por qué elegirnos" style="width:100%; max-height:300px; object-fit:cover; border-radius:10px; margin-top:10px;">
+
+  </div>
+
+  <!-- Carrito -->
+  <div id="cart" class="cart">
+    <h3>Tu Carrito</h3>
+    <ul id="cart-items"></ul>
+    <div class="total" id="cart-total">Total: $0.00</div>
+    <button id="close-cart" onclick="closeCart()">Cerrar</button>
+  </div>
+
+ <script src="script.js"></script>
+  <script>
+    // simple carousel
+    const slides = document.querySelectorAll('.main-carousel img');
+    let current = 0;
+    setInterval(() => {
+      slides[current].classList.remove('active');
+      current = (current + 1) % slides.length;
+      slides[current].classList.add('active');
+    }, 4000);
+  </script>
+</html>

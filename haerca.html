@@ -1,0 +1,128 @@
+<!DOCTYPE html> 
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Acerca - Canastito Fresco Don Lalo</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Estilos adicionales para la página Acerca */
+    .container { padding: 20px; max-width: 1200px; margin: auto; }
+    
+    /* Título principal centrado y más grande */
+    h1 {
+      color: #2a7f62;
+      text-align: center;
+      font-size: 3rem; /* Más grande */
+      margin-bottom: 40px;
+    }
+
+    h2, h3 { color: #2a7f62; }
+    h2 { margin-top: 30px; font-size: 2rem; }
+    h3 { margin-top: 20px; font-size: 1.5rem; }
+
+    p { line-height: 1.8; margin-bottom: 1rem; }
+
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-top: 20px; }
+    .card { padding: 20px; border: 1px solid #ddd; border-radius: 10px; background: #f9f9f9; }
+    .card img { max-width: 100%; border-radius: 10px; margin-bottom: 10px; }
+
+    .history img { width: 100%; max-height: 300px; object-fit: cover; border-radius: 10px; margin-top: 10px; }
+  </style>
+</head>
+<body>
+    <nav class="nav-links">
+      <a href="index.html">Inicio</a>
+      <a href="productos.html">Productos</a>
+      <a href="haerca.html">Acerca</a>
+      <a href="contacto.html">Contacto</a>
+      <button id="cartBtn" data-code="btn_cart">🧺 Carrito <span id="cartCount" style="background:var(--accent);color:white;padding:2px 8px;border-radius:999px;margin-left:8px;font-weight:800">0</span></button>
+    </nav>
+
+  <main class="container">
+    <h1>Acerca de Canastito Fresco Don Lalo</h1>
+
+    <!-- Misión y Visión -->
+    <section>
+      <h2>Misión</h2>
+      <p>Nuestra misión es ofrecer alimentos frescos, saludables y accesibles, apoyando a pequeños productores locales y promoviendo prácticas sostenibles. Buscamos que cada hogar disfrute de productos de alta calidad, nutritivos y responsables con el medio ambiente, fomentando hábitos de consumo conscientes y saludables.</p>
+
+      <h2>Visión</h2>
+      <p>Ser reconocidos como el referente de confianza en nuestra comunidad, destacando por la frescura de nuestros productos, la responsabilidad social y ambiental, y nuestro compromiso con la salud y satisfacción de nuestros clientes. Aspiramos a expandir nuestro alcance, conectando más productores locales con consumidores que valoren la calidad, la transparencia y la sostenibilidad.</p>
+    </section>
+
+    <!-- Valores -->
+    <section class="grid">
+      <div class="card">
+        <img src="carrusel/frescura.jpg" alt="Frescura">
+        <h3>Frescura</h3>
+        <p>Garantizamos productos frescos del campo a tu mesa, seleccionados diariamente y revisados con rigurosos estándares de calidad.</p>
+      </div>
+      <div class="card">
+        <img src="carrusel/Sostenibilidad.jpg" alt="Sostenibilidad">
+        <h3>Sostenibilidad</h3>
+        <p>Promovemos prácticas agrícolas responsables, apoyamos el comercio justo con productores locales y minimizamos el impacto ambiental en cada etapa de nuestro proceso.</p>
+      </div>
+      <div class="card">
+        <img src="carrusel/Comunidad.jpg" alt="Comunidad">
+        <h3>Comunidad</h3>
+        <p>Fomentamos la conexión entre productores y clientes, creando relaciones duraderas y fortaleciendo la economía local y la vida comunitaria.</p>
+      </div>
+      <div class="card">
+        <img src="carrusel/Transparencia.jpg" alt="Transparencia">
+        <h3>Transparencia</h3>
+        <p>Compartimos información clara sobre el origen, calidad y proceso de nuestros productos, para que los clientes compren con confianza.</p>
+      </div>
+    </section>
+
+    <!-- Historia -->
+    <section class="history" style="margin-top:30px">
+      <h2>Nuestra Historia</h2>
+      <p>Canastito Fresco Don Lalo nace del sueño de un pequeño agricultor apasionado por la frescura y calidad de los productos naturales. Desde hace más de 10 años, hemos trabajado para acercar alimentos saludables a cada hogar, siempre respetando el medio ambiente y apoyando a los productores locales.</p>
+      <img src="carrusel/historia.jpg" alt="Historia de Canastito Fresco">
+    </section>
+
+    <!-- ¿Por qué elegirnos? -->
+    <section style="margin-top:30px" class="grid">
+      <div class="card">
+        <h3>¿Por qué elegirnos?</h3>
+        <p>Seleccionamos personalmente a los productores, cuidamos cada detalle en la cadena de suministro y garantizamos productos frescos y nutritivos para ti y tu familia. Además, fomentamos prácticas sostenibles y educamos a nuestros clientes sobre alimentación saludable.</p>
+        <img src="carrusel/b4f73478-dd17-4335-9ceb-cfd091d534d1.jpg" alt="Por qué elegirnos">
+      </div>
+    </section>
+
+  </main>
+
+  <!-- cart modal -->
+  <div id="cartModal" class="cart-modal" role="dialog" aria-hidden="true">
+    <div class="cart-header">
+      <div style="font-weight:800">Tu Carrito</div>
+      <div><button id="closeCart" style="background:none;border:none;cursor:pointer">✖</button></div>
+    </div>
+    <div id="cartBody" class="cart-body"></div>
+    <div class="cart-footer">
+      <div class="total-row"><span>Total</span><span id="cartTotal">$0.00</span></div>
+      <div style="display:flex;gap:8px">
+        <button onclick="alert('Finalizar compra (simulado)')" style="flex:1;padding:10px;border-radius:8px;border:none;background:var(--verde-oscuro);color:white;font-weight:800">Pagar</button>
+        <button onclick="localStorage.removeItem('canastitoCart');location.reload()" style="padding:10px;border-radius:8px;border:1px solid #ddd;background:white">Vaciar</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">© Canastito Fresco Don Lalo</div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    // simple carousel
+    const slides = document.querySelectorAll('.main-carousel img');
+    let current = 0;
+    setInterval(() => {
+      slides[current]?.classList.remove('active');
+      current = (current + 1) % slides.length;
+      slides[current]?.classList.add('active');
+    }, 4000);
+  </script>
+</body>
+</html>

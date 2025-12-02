@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Productos - Canastito Fresco Don Lalo</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Título principal centrado y más grande */
+    h2 {
+      text-align: center;
+      font-size: 3rem; /* Ajusta el tamaño según prefieras */
+      font-weight: bold;
+      color: #2a7f62;
+      margin: 30px 0 20px 0;
+      letter-spacing: 1px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="inicio.html">Inicio</a></li>
+        <li><a href="Productos.html">Productos</a></li>
+        <li><a href="about.html">Acerca</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="#" onclick="toggleCart()">Carrito</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="container">
+    <h2>Nuestros Productos</h2>
+
+    <!-- Verduras -->
+    <h3>Verduras</h3>
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="verduras/calabaza.jpg" alt="calabaza">
+        <h4>calabaza</h4>
+        <p>$32.00</p>
+        <input type="number" min="0.1" step="0.1" placeholder="Kilos" id="kilo-lechuga">
+        <button onclick="addToCart('Lechuga Fresca',15.00, document.getElementById('kilo-lechuga').value)">Añadir al carrito</button>
+      </div>
+      <div class="product-card">
+        <img src="verduras/zanahorias.jpg" alt="Zanahoria">
+        <h4>Zanahoria</h4>
+        <p>$22.00</p>
+        <input type="number" min="0.1" step="0.1" placeholder="Kilos" id="kilo-zanahoria">
+        <button onclick="addToCart('Zanahoria',10.00, document.getElementById('kilo-zanahoria').value)">Añadir al carrito</button>
+      </div>
+      <div class="product-card">
+        <img src="verduras/tomate rojo.jpg" alt="Tomate">
+        <h4>Tomate</h4>
+        <p>$28.00</p>
+        <input type="number" min="0.1" step="0.1" placeholder="Kilos" id="kilo-tomate">
+        <button onclick="addToCart('Tomate',18.00, document.getElementById('kilo-tomate').value)">Añadir al carrito</button>
+      </div>
+      <div class="product-card">
+        <img src="verduras/Pepino.jpg" alt="Pepino">
+        <h4>Pepino</h4>
+        <p>$28.00</p>
+        <input type="number" min="0.1" step="0.1" placeholder="Kilos" id="kilo-pepino">
+        <button onclick="addToCart('Pepino',12.00, document.getElementById('kilo-pepino').value)">Añadir al carrito</button>
+      </div>
+      <div class="product-card">
+        <img src="verduras/Pimiento.jpg" alt="Pimiento">
+        <h4>Pimiento</h4>
+        <p>$60.00</p>
+        <input type="number" min="0.1" step="0.1" placeholder="Kilos" id="kilo-pimiento">
+        <button onclick="addToCart('Pimiento',20.00, document.getElementById('kilo-pimiento').value)">Añadir al carrito</button>
+      </div>
+      <div class="product-card">
+        <img src="verduras/Cebolla1.jpg" alt="Cebolla">
+        <h4>Cebolla</h4>
+        <p>$20.00</p>
+        <input type="number" min="0.1" step="0.1" placeholder="Kilos" id="kilo-cebolla">
+        <button onclick="addToCart('Cebolla',14.00, document.getElementById('kilo-cebolla').value)">Añadir al carrito</button>
+      </div>
+      <div class="product-card">
+        <img src="verduras/Ajo.jpg" alt="Ajo">
+        <h4>Ajo</h4>
+        <p>$22.00</p>
+        <input type="number" min="0.1" step="0.1" placeholder="Kilos" id="kilo-ajo">
+        <button onclick="addToCart('Ajo',22.00, document.getElementById('kilo-ajo').value)">Añadir al carrito</button>
+      </div>
+      <div class="product-card">
+        <img src="verduras/Brócoli.jpg" alt="Brócoli">
+        <h4>Brócoli</h4>
+        <p>$19.00</p>
+        <input type="number" min="0.1" step="0.1" placeholder="Kilos" id="kilo-brocoli">
+        <button onclick="addToCart('Brócoli',19.00, document.getElementById('kilo-brocoli').value)">Añadir al carrito</button>
+      </div>
+      <div class="product-card">
+        <img src="verduras/Espinaca.jpg" alt="Espinaca">
+        <h4>Espinaca</h4>
+        <p>$16.00</p>
+        <input type="number" min="0.1" step="0.1" placeholder="Kilos" id="kilo-espinaca">
+        <button onclick="addToCart('Espinaca',16.00, document.getElementById('kilo-espinaca').value)">Añadir al carrito</button>
+      </div>
+      <div class="product-card">
+        <img src="verduras/Repollo.jpg" alt="Repollo">
+        <h4>Repollo</h4>
+        <p>$13.00</p>
+        <input type="number" min="0.1" step="0.1" placeholder="Kilos" id="kilo-repollo">
+        <button onclick="addToCart('Repollo',13.00, document.getElementById('kilo-repollo').value)">Añadir al carrito</button>
+      </div>
+    </div>
+
+    <!-- Frutas -->
+    <h3>Frutas</h3>
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="frutas/mazana roja.jpg" alt="Manzana Roja">
+        <h4>Manzana Roja</h4>
+        <p>$20.00</p>
+        <input type="number" min="0.1" step="0.1" placeholder="Kilos" id="kilo-manzana">
+        <button onclick="addToCart('Manzana Roja',20.00, document.getElementById('kilo-manzana').value)">Añadir al carrito</button>
+      </div>
+      <div class="product-card">
+        <img src="frutas/platano.jpg" alt="Plátano">
+        <h4>Plátano</h4>
+        <p>$18.00</p>
+        <input type="number" min="0.1" step="0.1" placeholder="Kilos" id="kilo-platano">
+        <button onclick="addToCart('Plátano',12.00, document.getElementById('kilo-platano').value)">Añadir al carrito</button>
+      </div>
+      <div class="product-card">
+        <img src="frutas/nranja.jpg" alt="Naranja">
+        <h4>Naranja</h4>
+        <p>$20.00</p>
+        <input type="number" min="0.1" step="0.1" placeholder="Kilos" id="kilo-naranja">
+        <button onclick="addToCart('Naranja',18.00, document.getElementById('kilo-naranja').value)">Añadir al carrito</button>
+      </div>
+      <div class="product-card">
+        <img src="frutas/Fresa.jpg" alt="Fresa">
+        <h4>Fresa</h4>
+        <p>$75.00</p>
+        <input type="number" min="0.1" step="0.1" placeholder="Kilos" id="kilo-fresa">
+        <button onclick="addToCart('Fresa',25.00, document.getElementById('kilo-fresa').value)">Añadir al carrito</button>
+      </div>
+      <div class="product-card">
+        <img src="frutas/Pera.jpg" alt="Pera">
+        <h4>Pera</h4>
+        <p>$65.00</p>
+        <input type="number" min="0.1" step="0.1" placeholder="Kilos" id="kilo-pera">
+        <button onclick="addToCart('Pera',22.00, document.getElementById('kilo-pera').value)">Añadir al carrito</button>
+      </div>
+      <div class="product-card">
+        <img src="frutas/mango.jpg" alt="Mango">
+        <h4>Mango</h4>
+        <p>$28.00</p>
+        <input type="number" min="0.1" step="0.1" placeholder="Kilos" id="kilo-mango">
+        <button onclick="addToCart('Mango',28.00, document.getElementById('kilo-mango').value)">Añadir al carrito</button>
+      </div>
+      <div class="product-card">
+        <img src="frutas/Kiwi.jpg" alt="Kiwi">
+        <h4>Kiwi</h4>
+        <p>$30.00</p>
+        <input type="number" min="0.1" step="0.1" placeholder="Kilos" id="kilo-kiwi">
+        <button onclick="addToCart('Kiwi',30.00, document.getElementById('kilo-kiwi').value)">Añadir al carrito</button>
+      </div>
+      <div class="product-card">
+        <img src="frutas/uva.jpg" alt="Uva">
+        <h4>Uva</h4>
+        <p>$100.00</p>
+        <input type="number" min="0.1" step="0.1" placeholder="Kilos" id="kilo-uva">
+        <button onclick="addToCart('Uva',24.00, document.getElementById('kilo-uva').value)">Añadir al carrito</button>
+      </div>
+      <div class="product-card">
+        <img src="frutas/Piña.jpg" alt="Piña">
+        <h4>Piña</h4>
+        <p>$35.00</p>
+        <input type="number" min="0.1" step="0.1" placeholder="Kilos" id="kilo-pina">
+        <button onclick="addToCart('Piña',35.00, document.getElementById('kilo-pina').value)">Añadir al carrito</button>
+      </div>
+      <div class="product-card">
+        <img src="frutas/Cereza.jpg" alt="Cereza">
+        <h4>Cereza</h4>
+        <p>$40.00</p>
+        <input type="number" min="0.1" step="0.1" placeholder="Kilos" id="kilo-cereza">
+        <button onclick="addToCart('Cereza',40.00, document.getElementById('kilo-cereza').value)">Añadir al carrito</button>
+      </div>
+    </div>
+
+    <!-- Semillas y Hierbas igual, sin cambios -->
+
+  </div>
+
+  <div id="cart" class="cart">
+    <h3>Tu Carrito</h3>
+    <ul id="cart-items"></ul>
+    <div class="total" id="cart-total">Total: $0.00</div>
+    <button id="close-cart" onclick="closeCart()">Cerrar</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
